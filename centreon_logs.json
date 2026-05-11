@@ -1,0 +1,24 @@
+{"host_name":"web-server","service_description":"HTTP","plugin_output":"CRITICAL - SQL injection detected from 185.220.101.1","state":"CRITICAL","timestamp":"2026-05-04T16:10:00Z"}
+{"timestamp":"2026-05-04T18:20:00","message":"Failed password for invalid user admin from 192.168.1.50","severity":"high"}
+{"host_name":"web-prod-01","service_description":"CPU Usage","state":"WARNING","plugin_output":"WARNING - CPU usage 92%","severity":"medium"}
+{"host_name":"db-prod-01","service_description":"MySQL","plugin_output":"CRITICAL - MySQL service DOWN","state":"CRITICAL","timestamp":"2026-05-04T18:35:00Z"}
+{"host_name":"proxy-server","service_description":"Bandwidth","plugin_output":"WARNING - Network traffic unusually high from 45.33.32.156","state":"WARNING","timestamp":"2026-05-04T18:40:00Z"}
+{"host_name":"mail-server","service_description":"SMTP","plugin_output":"CRITICAL - SMTP authentication brute force detected from 103.24.12.9","state":"CRITICAL","timestamp":"2026-05-04T18:42:00Z"}
+{"host_name":"firewall","service_description":"Port Scan","plugin_output":"WARNING - Port scanning activity detected from 172.16.1.77","state":"WARNING","timestamp":"2026-05-04T18:45:00Z"}
+{"host_name":"web-server","service_description":"Disk Usage","plugin_output":"WARNING - Disk usage reached 95%","state":"WARNING","timestamp":"2026-05-04T18:50:00Z"}
+{"host_name":"api-gateway","service_description":"HTTP","plugin_output":"CRITICAL - Multiple 500 errors detected","state":"CRITICAL","timestamp":"2026-05-04T18:55:00Z"}
+{"host_name":"vpn-server","service_description":"OpenVPN","plugin_output":"CRITICAL - Suspicious VPN login detected from 88.12.44.201","state":"CRITICAL","timestamp":"2026-05-04T19:00:00Z"}
+{"host_name":"web-prod-01","service_description":"CPU Usage","plugin_output":"WARNING - CPU usage 92%","state":"WARNING","timestamp":"2026-05-04T18:30:00Z"}
+{"host_name":"web-prod-01","service_description":"CPU Usage","plugin_output":"WARNING - CPU usage 92%","state":"WARNING","timestamp":"2026-05-04T18:30:00Z"}
+{"timestamp":"2026-05-04T18:20:00","message":"Failed password for invalid user admin from 192.168.1.50","severity":"high"}
+{"_type":"service_status","host_name":"srv-web-01","service_description":"CPU Load","current_state":1,"last_hard_state":1,"state_type":1,"attempt":3,"max_attempts":5,"output":"WARNING: CPU load average: 82%","perfdata":"'load1'=8.20;5.00;10.00;0; 'load5'=7.80;4.00;8.00;0;","last_check":1778162482,"next_check":1778162542,"host_id":12,"service_id":48}
+{"_type":"service_status","host_name":"srv-db-01","service_description":"Disk Space","current_state":2,"last_hard_state":2,"state_type":1,"attempt":5,"max_attempts":5,"output":"CRITICAL: Disk /var usage at 97%","perfdata":"'/var'=97%;80;90;0;100","host_id":15,"service_id":51}
+{"_type":"service_status","host_name":"srv-db-01","service_description":"Disk Space","current_state":2,"last_hard_state":2,"state_type":1,"attempt":5,"max_attempts":5,"output":"CRITICAL: Disk /var usage at 97%","perfdata":"'/var'=97%;80;90;0;100","host_id":15,"service_id":51}
+{"_type":"service_status","host_name":"srv-db-01","service_description":"Disk Space","current_state":2,"last_hard_state":2,"state_type":1,"attempt":5,"max_attempts":5,"output":"CRITICAL: Disk /var usage at 97%","perfdata":"'/var'=97%;80;90;0;100","host_id":15,"service_id":51}
+{"_type":"service_status","host_name":"srv-db-01","service_description":"Disk Space","current_state":2,"last_hard_state":2,"state_type":1,"attempt":5,"max_attempts":5,"output":"CRITICAL: Disk /var usage at 97%","perfdata":"'/var'=97%;80;90;0;100","host_id":15,"service_id":51}
+{"_type":"service_status","host_name":"srv-db-01","service_description":"Disk Space","current_state":2,"last_hard_state":2,"state_type":1,"attempt":5,"max_attempts":5,"output":"CRITICAL: Disk /var usage at 97%","perfdata":"'/var'=97%;80;90;0;100","host_id":15,"service_id":51}
+{"_type":"service_status","host_name":"srv-db-01","service_description":"Disk Space","current_state":2,"last_hard_state":2,"state_type":1,"attempt":5,"max_attempts":5,"output":"CRITICAL: Disk /var usage at 97%","perfdata":"'/var'=97%;80;90;0;100","host_id":15,"service_id":51}
+{"timestamp":"2026-05-04T18:20:00","message":"Failed password for invalid user admin from 192.168.1.50","severity":"high"}
+{"timestamp":"2026-05-04T18:20:00","message":"cpu surcharge 98%","severity":"high"}
+{"host_name":"waf-prod","service_description":"Web Application Firewall","plugin_output":"CRITICAL - Cross-site scripting attempt blocked from 176.65.134.77","state":"CRITICAL","timestamp":"2026-05-08T09:20:41Z"}
+{"timestamp":"2026-05-04T18:20:00","message":"Failed password for invalid user admin from 192.168.1.50","severity":"high"}
