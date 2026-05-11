@@ -1,0 +1,735 @@
+{
+  "generated_at": "2026-05-10T22:46:03.982823",
+  "total": 144,
+  "passed": 144,
+  "failed": 0,
+  "success_rate": 100.0,
+  "performance": {
+    "classify_avg_ms": 0.491,
+    "classify_median_ms": 0.447,
+    "classify_p95_ms": 0.806,
+    "batch_throughput": 2092.0
+  },
+  "results": [
+    {
+      "id": "T-CLS-IMPORT",
+      "status": "PASS",
+      "msg": "Module classifier importé avec succès"
+    },
+    {
+      "id": "T-CLS-FN-QUICK_IDENTI",
+      "status": "PASS",
+      "msg": "Fonction quick_identify_attack() présente"
+    },
+    {
+      "id": "T-CLS-FN-PARSE_LOG",
+      "status": "PASS",
+      "msg": "Fonction parse_log() présente"
+    },
+    {
+      "id": "T-CLS-FN-EXTRACT_FEAT",
+      "status": "PASS",
+      "msg": "Fonction extract_features() présente"
+    },
+    {
+      "id": "T-CLS-FN-CLASSIFY",
+      "status": "PASS",
+      "msg": "Fonction classify() présente"
+    },
+    {
+      "id": "T-CLS-FN-BUILD_PAYLOA",
+      "status": "PASS",
+      "msg": "Fonction build_payload() présente"
+    },
+    {
+      "id": "T-CLS-FN-COMPUTE_TI_S",
+      "status": "PASS",
+      "msg": "Fonction compute_ti_scores() présente"
+    },
+    {
+      "id": "T-CLS-FN-_EXTRACT_NOD",
+      "status": "PASS",
+      "msg": "Fonction _extract_nod32_attack() présente"
+    },
+    {
+      "id": "T-CLS-FN-_EXTRACT_CEN",
+      "status": "PASS",
+      "msg": "Fonction _extract_centreon_attack() présente"
+    },
+    {
+      "id": "T-CLS-FN-_EXTRACT_WAZ",
+      "status": "PASS",
+      "msg": "Fonction _extract_wazuh_attack() présente"
+    },
+    {
+      "id": "T-WAZ-SSH_BRUTE_",
+      "status": "PASS",
+      "msg": "Brute-force SSH via groupes → ssh_brute_force"
+    },
+    {
+      "id": "T-WAZ-RDP_BRUTE_",
+      "status": "PASS",
+      "msg": "Brute-force RDP via groupe rdp_brute → rdp_brute_force"
+    },
+    {
+      "id": "T-WAZ-SQL_INJECT",
+      "status": "PASS",
+      "msg": "SQL injection via groupe sqli → sql_injection"
+    },
+    {
+      "id": "T-WAZ-MIMIKATZ_D",
+      "status": "PASS",
+      "msg": "Mimikatz via description → mimikatz_detected"
+    },
+    {
+      "id": "T-WAZ-PRIVILEGE_",
+      "status": "PASS",
+      "msg": "Escalade de privilège → privilege_escalation"
+    },
+    {
+      "id": "T-WAZ-RANSOMWARE",
+      "status": "PASS",
+      "msg": "Ransomware via description → ransomware"
+    },
+    {
+      "id": "T-WAZ-DATA_EXFIL",
+      "status": "PASS",
+      "msg": "Data exfiltration → data_exfiltration"
+    },
+    {
+      "id": "T-WAZ-PORT_SCAN",
+      "status": "PASS",
+      "msg": "Port scan via description → port_scan"
+    },
+    {
+      "id": "T-WAZ-LEVEL13-FALLBACK",
+      "status": "PASS",
+      "msg": "level≥13 sans groupe → unauthorized_access (obtenu=unauthorized_access)"
+    },
+    {
+      "id": "T-WAZ-QUICK-ID",
+      "status": "PASS",
+      "msg": "quick_identify_attack WAZUH → ssh_brute_force"
+    },
+    {
+      "id": "T-NOD-RANSOMWARE",
+      "status": "PASS",
+      "msg": "Ransomware FileCoder → ransomware"
+    },
+    {
+      "id": "T-NOD-TROJAN",
+      "status": "PASS",
+      "msg": "Trojan générique → trojan"
+    },
+    {
+      "id": "T-NOD-RAT",
+      "status": "PASS",
+      "msg": "RAT NjRAT → rat"
+    },
+    {
+      "id": "T-NOD-CRYPTO_MIN",
+      "status": "PASS",
+      "msg": "Crypto miner XMRig → crypto_miner"
+    },
+    {
+      "id": "T-NOD-BACKDOOR",
+      "status": "PASS",
+      "msg": "Backdoor Agent → backdoor"
+    },
+    {
+      "id": "T-NOD-STEALER",
+      "status": "PASS",
+      "msg": "Stealer RedLine → stealer"
+    },
+    {
+      "id": "T-NOD-ROOTKIT",
+      "status": "PASS",
+      "msg": "Rootkit → rootkit"
+    },
+    {
+      "id": "T-NOD-WORM",
+      "status": "PASS",
+      "msg": "Worm Conficker → worm"
+    },
+    {
+      "id": "T-NOD-KEYLOGGER",
+      "status": "PASS",
+      "msg": "Keylogger → keylogger"
+    },
+    {
+      "id": "T-NOD-EXPLOIT",
+      "status": "PASS",
+      "msg": "Exploit CVE → exploit"
+    },
+    {
+      "id": "T-NOD-EXPLOIT",
+      "status": "PASS",
+      "msg": "PDF exploit → exploit"
+    },
+    {
+      "id": "T-NOD-OFFICE_MAC",
+      "status": "PASS",
+      "msg": "Office macro → office_macro_attack"
+    },
+    {
+      "id": "T-NOD-DROPPER",
+      "status": "PASS",
+      "msg": "JavaScript malware → dropper"
+    },
+    {
+      "id": "T-NOD-POWERSHELL",
+      "status": "PASS",
+      "msg": "PowerShell attack → powershell_attack"
+    },
+    {
+      "id": "T-NOD-ADWARE",
+      "status": "PASS",
+      "msg": "Adware générique → adware"
+    },
+    {
+      "id": "T-NOD-DROPPER",
+      "status": "PASS",
+      "msg": "Dropper → dropper"
+    },
+    {
+      "id": "T-NOD-BANKER",
+      "status": "PASS",
+      "msg": "Banker Emotet → banker"
+    },
+    {
+      "id": "T-NOD-SPYWARE",
+      "status": "PASS",
+      "msg": "Spyware → spyware"
+    },
+    {
+      "id": "T-NOD-EMPTY-FALLBACK",
+      "status": "PASS",
+      "msg": "ThreatName/Type vides → malware_execution"
+    },
+    {
+      "id": "T-NOD-QUICK-ID",
+      "status": "PASS",
+      "msg": "quick_identify_attack NOD32 ransomware → ransomware"
+    },
+    {
+      "id": "T-CEN-HOST_DOWN",
+      "status": "PASS",
+      "msg": "Host DOWN → host_down"
+    },
+    {
+      "id": "T-CEN-HIGH_CPU",
+      "status": "PASS",
+      "msg": "CPU critique → high_cpu"
+    },
+    {
+      "id": "T-CEN-HIGH_MEMOR",
+      "status": "PASS",
+      "msg": "Mémoire critique → high_memory"
+    },
+    {
+      "id": "T-CEN-DISK_FULL",
+      "status": "PASS",
+      "msg": "Disque plein → disk_full"
+    },
+    {
+      "id": "T-CEN-DATABASE_U",
+      "status": "PASS",
+      "msg": "Base de données inaccessible → database_unreachable"
+    },
+    {
+      "id": "T-CEN-WEB_SERVIC",
+      "status": "PASS",
+      "msg": "Service HTTP down → web_service_down"
+    },
+    {
+      "id": "T-CEN-SMTP_FAILU",
+      "status": "PASS",
+      "msg": "SMTP failure → smtp_failure"
+    },
+    {
+      "id": "T-CEN-DNS_FAILUR",
+      "status": "PASS",
+      "msg": "DNS failure → dns_failure"
+    },
+    {
+      "id": "T-CEN-CERTIFICAT",
+      "status": "PASS",
+      "msg": "Certificat SSL expiré → certificate_expired"
+    },
+    {
+      "id": "T-CEN-FIREWALL_D",
+      "status": "PASS",
+      "msg": "Firewall désactivé → firewall_disabled"
+    },
+    {
+      "id": "T-CEN-BRUTE_FORC",
+      "status": "PASS",
+      "msg": "Brute force détecté → brute_force_detected"
+    },
+    {
+      "id": "T-CEN-QUICK-ID",
+      "status": "PASS",
+      "msg": "quick_identify_attack CENTREON DOWN → host_down"
+    },
+    {
+      "id": "T-PARSE-WAZ-SOURCE_PRÉSENTE",
+      "status": "PASS",
+      "msg": "WAZUH parse_log : source présente"
+    },
+    {
+      "id": "T-PARSE-WAZ-ATTACK_TYPE_PRÉ",
+      "status": "PASS",
+      "msg": "WAZUH parse_log : attack_type présent"
+    },
+    {
+      "id": "T-PARSE-WAZ-SEVERITY_SCORE_",
+      "status": "PASS",
+      "msg": "WAZUH parse_log : severity_score présent"
+    },
+    {
+      "id": "T-PARSE-WAZ-IP_REPUTATION_P",
+      "status": "PASS",
+      "msg": "WAZUH parse_log : ip_reputation présent"
+    },
+    {
+      "id": "T-PARSE-WAZ-FAILED_ATTEMPTS",
+      "status": "PASS",
+      "msg": "WAZUH parse_log : failed_attempts présent"
+    },
+    {
+      "id": "T-PARSE-WAZ-TIMESTAMP_PRÉSE",
+      "status": "PASS",
+      "msg": "WAZUH parse_log : timestamp présent"
+    },
+    {
+      "id": "T-PARSE-WAZ-TS-ISO",
+      "status": "PASS",
+      "msg": "Timestamp au format ISO 8601 : 2026-05-10T14:30:00Z"
+    },
+    {
+      "id": "T-PARSE-NOD-SOURCE_NOD32",
+      "status": "PASS",
+      "msg": "NOD32 parse_log : source NOD32"
+    },
+    {
+      "id": "T-PARSE-NOD-THREATNAME_PRÉS",
+      "status": "PASS",
+      "msg": "NOD32 parse_log : ThreatName présent"
+    },
+    {
+      "id": "T-PARSE-NOD-INFECTED_FILE_P",
+      "status": "PASS",
+      "msg": "NOD32 parse_log : infected_file présent"
+    },
+    {
+      "id": "T-PARSE-NOD-SEVERITY_>=_0.9",
+      "status": "PASS",
+      "msg": "NOD32 parse_log : severity >= 0.9"
+    },
+    {
+      "id": "T-PARSE-NOD-TS-ISO",
+      "status": "PASS",
+      "msg": "Timestamp NOD32 au format ISO 8601 : 2026-05-10T21:46:03.41639"
+    },
+    {
+      "id": "T-PARSE-CEN-SOURCE_CENTREON",
+      "status": "PASS",
+      "msg": "CENTREON parse_log : source CENTREON"
+    },
+    {
+      "id": "T-PARSE-CEN-CENTREON_HOST_P",
+      "status": "PASS",
+      "msg": "CENTREON parse_log : centreon_host présent"
+    },
+    {
+      "id": "T-PARSE-CEN-SERVICE_DESCRIP",
+      "status": "PASS",
+      "msg": "CENTREON parse_log : service_description présent"
+    },
+    {
+      "id": "T-PARSE-CEN-CENTREON_STATE_",
+      "status": "PASS",
+      "msg": "CENTREON parse_log : centreon_state présent"
+    },
+    {
+      "id": "T-PARSE-CEN-SEVERITY_CALCUL",
+      "status": "PASS",
+      "msg": "CENTREON parse_log : severity calculée"
+    },
+    {
+      "id": "T-FEAT-WAZUH_BRUTE_FOR-BOUNDS",
+      "status": "PASS",
+      "msg": "WAZUH brute_force haute sévérité : toutes features dans les bornes (67 features)"
+    },
+    {
+      "id": "T-FEAT-AUTH_SCORE-RANGE",
+      "status": "PASS",
+      "msg": "WAZUH brute_force haute sévérité : auth_score=0.4500 dans [0.3,1.0]"
+    },
+    {
+      "id": "T-FEAT-THREAT_SCORE-RANGE",
+      "status": "PASS",
+      "msg": "WAZUH brute_force haute sévérité : threat_score=0.2950 dans [0.2,1.0]"
+    },
+    {
+      "id": "T-FEAT-WAZUH_BRUTE_FOR-COMPLETE",
+      "status": "PASS",
+      "msg": "WAZUH brute_force haute sévérité : 67 features complètes"
+    },
+    {
+      "id": "T-FEAT-NOD32_RANSOMWAR-BOUNDS",
+      "status": "PASS",
+      "msg": "NOD32 ransomware critique : toutes features dans les bornes (67 features)"
+    },
+    {
+      "id": "T-FEAT-MALWARE_SCOR-RANGE",
+      "status": "PASS",
+      "msg": "NOD32 ransomware critique : malware_score=0.3500 dans [0.2,1.0]"
+    },
+    {
+      "id": "T-FEAT-IS_MALWARE_C-RANGE",
+      "status": "PASS",
+      "msg": "NOD32 ransomware critique : is_malware_crit=1.0000 dans [1.0,1.0]"
+    },
+    {
+      "id": "T-FEAT-NOD32_RANSOMWAR-COMPLETE",
+      "status": "PASS",
+      "msg": "NOD32 ransomware critique : 67 features complètes"
+    },
+    {
+      "id": "T-FEAT-CENTREON_HOST_D-BOUNDS",
+      "status": "PASS",
+      "msg": "CENTREON host_down : toutes features dans les bornes (67 features)"
+    },
+    {
+      "id": "T-FEAT-INFRA_SCORE-RANGE",
+      "status": "PASS",
+      "msg": "CENTREON host_down : infra_score=0.6000 dans [0.3,1.0]"
+    },
+    {
+      "id": "T-FEAT-IS_HOST_DOWN-RANGE",
+      "status": "PASS",
+      "msg": "CENTREON host_down : is_host_down=1.0000 dans [1.0,1.0]"
+    },
+    {
+      "id": "T-FEAT-CENTREON_HOST_D-COMPLETE",
+      "status": "PASS",
+      "msg": "CENTREON host_down : 67 features complètes"
+    },
+    {
+      "id": "T-FEAT-WAZUH_NORMAL_(B-BOUNDS",
+      "status": "PASS",
+      "msg": "WAZUH normal (bénin) : toutes features dans les bornes (67 features)"
+    },
+    {
+      "id": "T-FEAT-THREAT_SCORE-RANGE",
+      "status": "PASS",
+      "msg": "WAZUH normal (bénin) : threat_score=0.0230 dans [0.0,0.4]"
+    },
+    {
+      "id": "T-FEAT-WAZUH_NORMAL_(B-COMPLETE",
+      "status": "PASS",
+      "msg": "WAZUH normal (bénin) : 67 features complètes"
+    },
+    {
+      "id": "T-CLS-WAZUH_SSH_BRUTE_",
+      "status": "PASS",
+      "msg": "WAZUH SSH brute force → attack_type ssh_brute_force → atk=ssh_brute_force conf=0.75 method=quick_id"
+    },
+    {
+      "id": "T-CLS-NOD32_RANSOMWARE",
+      "status": "PASS",
+      "msg": "NOD32 ransomware → attack_type ransomware → atk=ransomware conf=0.98 method=quick_id"
+    },
+    {
+      "id": "T-CLS-CENTREON_HOST_DO",
+      "status": "PASS",
+      "msg": "CENTREON host DOWN → attack_type host_down → atk=host_down conf=0.91 method=quick_id"
+    },
+    {
+      "id": "T-CLS-WAZUH_MIMIKATZ_",
+      "status": "PASS",
+      "msg": "WAZUH mimikatz → confiance élevée → atk=mimikatz_detected conf=0.96 method=quick_id"
+    },
+    {
+      "id": "T-CLS-RÉSULTAT_CLASSIF",
+      "status": "PASS",
+      "msg": "Résultat classify() a les champs requis → atk=port_scan conf=0.45 method=quick_id"
+    },
+    {
+      "id": "T-CLS-CLASSIFY()_NE_PL",
+      "status": "PASS",
+      "msg": "classify() ne plante pas sur source inconnue → atk=other conf=0.55 method=rule_only"
+    },
+    {
+      "id": "T-CLS-ML-PATH",
+      "status": "PASS",
+      "msg": "Chemin ML actif → method=rule_only, ml_used=False"
+    },
+    {
+      "id": "T-CLS-ML-REFINED",
+      "status": "PASS",
+      "msg": "Chemin ml_refined_malware → method=rule_only, atk=malware_execution"
+    },
+    {
+      "id": "T-PAY-WAZUH-TYPE",
+      "status": "PASS",
+      "msg": "Payload WAZUH : payload est un dict"
+    },
+    {
+      "id": "T-PAY-WAZUH-FIELDS",
+      "status": "PASS",
+      "msg": "Payload WAZUH : tous les champs requis présents (9)"
+    },
+    {
+      "id": "T-PAY-WAZUH-SRC",
+      "status": "PASS",
+      "msg": "Payload WAZUH : source=WAZUH"
+    },
+    {
+      "id": "T-PAY-WAZUH-TI",
+      "status": "PASS",
+      "msg": "Payload WAZUH : scores TI sont numériques"
+    },
+    {
+      "id": "T-PAY-NOD32-TYPE",
+      "status": "PASS",
+      "msg": "Payload NOD32 : payload est un dict"
+    },
+    {
+      "id": "T-PAY-NOD32-FIELDS",
+      "status": "PASS",
+      "msg": "Payload NOD32 : tous les champs requis présents (7)"
+    },
+    {
+      "id": "T-PAY-NOD32-SRC",
+      "status": "PASS",
+      "msg": "Payload NOD32 : source=NOD32"
+    },
+    {
+      "id": "T-PAY-NOD32-TI",
+      "status": "PASS",
+      "msg": "Payload NOD32 : scores TI sont numériques"
+    },
+    {
+      "id": "T-PAY-CENTREON-TYPE",
+      "status": "PASS",
+      "msg": "Payload CENTREON : payload est un dict"
+    },
+    {
+      "id": "T-PAY-CENTREON-FIELDS",
+      "status": "PASS",
+      "msg": "Payload CENTREON : tous les champs requis présents (6)"
+    },
+    {
+      "id": "T-PAY-CENTREON-SRC",
+      "status": "PASS",
+      "msg": "Payload CENTREON : source=CENTREON"
+    },
+    {
+      "id": "T-PAY-CENTREON-TI",
+      "status": "PASS",
+      "msg": "Payload CENTREON : scores TI sont numériques"
+    },
+    {
+      "id": "T-PAY-WAZUH-CAP-FA",
+      "status": "PASS",
+      "msg": "failed_attempts capé à ≤ 100 : 100"
+    },
+    {
+      "id": "T-TI-RANSOMWARE-STRUCT",
+      "status": "PASS",
+      "msg": "Ransomware → TI score élevé : structure TI complète"
+    },
+    {
+      "id": "T-TI-RANSOMWA-TI_SCO",
+      "status": "PASS",
+      "msg": "Ransomware → TI score élevé : ti_score=0.5370 dans [0.5,1.0]"
+    },
+    {
+      "id": "T-TI-RANSOMWA-TACTIC",
+      "status": "PASS",
+      "msg": "Ransomware → TI score élevé : tactic_score=0.9900 dans [0.3,1.0]"
+    },
+    {
+      "id": "T-TI-PORT_SCAN-STRUCT",
+      "status": "PASS",
+      "msg": "Port scan → TI score faible : structure TI complète"
+    },
+    {
+      "id": "T-TI-PORT_SCA-TI_SCO",
+      "status": "PASS",
+      "msg": "Port scan → TI score faible : ti_score=0.1230 dans [0.0,0.6]"
+    },
+    {
+      "id": "T-TI-MIMIKATZ_D-STRUCT",
+      "status": "PASS",
+      "msg": "Mimikatz → techniques MITRE présentes : structure TI complète"
+    },
+    {
+      "id": "T-TI-MIMIKATZ-MITRE",
+      "status": "PASS",
+      "msg": "Mimikatz : techniques MITRE présentes = ['T1003.001']"
+    },
+    {
+      "id": "T-TI-REMOTE_COD-STRUCT",
+      "status": "PASS",
+      "msg": "CVE exploit → cve_score > 0 : structure TI complète"
+    },
+    {
+      "id": "T-TI-REMOTE_C-CVE_SC",
+      "status": "PASS",
+      "msg": "CVE exploit → cve_score > 0 : cve_score=0.8500 dans [0.1,1.0]"
+    },
+    {
+      "id": "T-TI-IOC-BAD-IP",
+      "status": "PASS",
+      "msg": "ioc_matches contient 'bad_ip' quand is_known_bad_ip=1 : ['bad_ip:185.220.65.77']"
+    },
+    {
+      "id": "T-MITRE-MAP-EXISTS",
+      "status": "PASS",
+      "msg": "_MITRE_MAP présent (134 entrées)"
+    },
+    {
+      "id": "T-MITRE-BRUTE_FORCE",
+      "status": "PASS",
+      "msg": "brute_force → tech=T1110 ✓, tactic=TA0006 ✓"
+    },
+    {
+      "id": "T-MITRE-RANSOMWARE",
+      "status": "PASS",
+      "msg": "ransomware → tech=T1486 ✓, tactic=TA0040 ✓"
+    },
+    {
+      "id": "T-MITRE-SQL_INJECTIO",
+      "status": "PASS",
+      "msg": "sql_injection → tech=T1190 ✓, tactic=TA0001 ✓"
+    },
+    {
+      "id": "T-MITRE-DATA_EXFILTR",
+      "status": "PASS",
+      "msg": "data_exfiltration → tech=T1041 ✓, tactic=TA0010 ✓"
+    },
+    {
+      "id": "T-MITRE-LATERAL_MOVE",
+      "status": "PASS",
+      "msg": "lateral_movement → tech=T1021 ✓, tactic=TA0008 ✓"
+    },
+    {
+      "id": "T-MITRE-PRIVILEGE_ES",
+      "status": "PASS",
+      "msg": "privilege_escalation → tech=T1068 ✓, tactic=TA0004 ✓"
+    },
+    {
+      "id": "T-MITRE-C2_COMMUNICA",
+      "status": "PASS",
+      "msg": "c2_communication → tech=T1071 ✓, tactic=TA0011 ✓"
+    },
+    {
+      "id": "T-MITRE-MIMIKATZ_DET",
+      "status": "PASS",
+      "msg": "mimikatz_detected → tech=T1003.001 ✓, tactic=TA0006 ✓"
+    },
+    {
+      "id": "T-MITRE-PASS_THE_HAS",
+      "status": "PASS",
+      "msg": "pass_the_hash → tech=T1550.002 ✓, tactic=TA0008 ✓"
+    },
+    {
+      "id": "T-MITRE-DNS_TUNNELIN",
+      "status": "PASS",
+      "msg": "dns_tunneling → tech=T1071.004 ✓, tactic=TA0011 ✓"
+    },
+    {
+      "id": "T-MITRE-OTHER-FALLBACK",
+      "status": "PASS",
+      "msg": "Entrée 'other' présente dans _MITRE_MAP (fallback garanti)"
+    },
+    {
+      "id": "T-MITRE-GLOBAL-TECH-FORMAT",
+      "status": "PASS",
+      "msg": "Toutes les techniques au format T1xxx (134 entrées vérifiées)"
+    },
+    {
+      "id": "T-MITRE-GLOBAL-TAC-FORMAT",
+      "status": "PASS",
+      "msg": "Toutes les tactics au format TA0xxx (134 entrées vérifiées)"
+    },
+    {
+      "id": "T-EDGE-MINIMAL-WAZ",
+      "status": "PASS",
+      "msg": "Alerte minimale WAZUH → atk=brute_force (pas de crash)"
+    },
+    {
+      "id": "T-EDGE-NOD-NO-THREAT",
+      "status": "PASS",
+      "msg": "NOD32 sans threat meta → atk=malware_execution (pas de crash)"
+    },
+    {
+      "id": "T-EDGE-CEN-NO-STATE",
+      "status": "PASS",
+      "msg": "CENTREON sans state → atk=service_down (pas de crash)"
+    },
+    {
+      "id": "T-EDGE-BENIGN-SEV0",
+      "status": "PASS",
+      "msg": "Trafic bénin → threat_score=0.0335 < 0.5"
+    },
+    {
+      "id": "T-EDGE-UNKNOWN-ATK",
+      "status": "PASS",
+      "msg": "Attack type inconnu → fallback=other (pas de crash)"
+    },
+    {
+      "id": "T-EDGE-CRIT-MAX",
+      "status": "PASS",
+      "msg": "Critique max → threat_score=0.4000 ≥ 0.35 ✓"
+    },
+    {
+      "id": "T-EDGE-HUGE-ATTEMPTS",
+      "status": "PASS",
+      "msg": "failed_attempts=99999 → atk=brute_force (pas de crash)"
+    },
+    {
+      "id": "T-EDGE-CATALOG-WAZ",
+      "status": "PASS",
+      "msg": "_ATTACK_CATALOG : 97 attaques WAZUH"
+    },
+    {
+      "id": "T-EDGE-CATALOG-NOD",
+      "status": "PASS",
+      "msg": "_ATTACK_CATALOG : 49 attaques NOD32"
+    },
+    {
+      "id": "T-EDGE-CATALOG-CEN",
+      "status": "PASS",
+      "msg": "_ATTACK_CATALOG : 37 attaques CENTREON"
+    },
+    {
+      "id": "T-EDGE-WAZUH-LVL13-NO-GRP",
+      "status": "PASS",
+      "msg": "WAZUH level=13, aucun groupe → unauthorized_access (obtenu=unauthorized_access)"
+    },
+    {
+      "id": "T-PERF-CLS-AVG",
+      "status": "PASS",
+      "msg": "Latence moyenne = 0.491 ms < 50 ms ✓"
+    },
+    {
+      "id": "T-PERF-CLS-MEDIAN",
+      "status": "PASS",
+      "msg": "Latence médiane = 0.447 ms < 30 ms ✓"
+    },
+    {
+      "id": "T-PERF-CLS-P95",
+      "status": "PASS",
+      "msg": "Latence P95 = 0.806 ms < 100 ms ✓"
+    },
+    {
+      "id": "T-PERF-CLS-BATCH",
+      "status": "PASS",
+      "msg": "Débit batch = 2092 alertes/s > 2000 ✓"
+    }
+  ]
+}
